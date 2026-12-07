@@ -104,7 +104,12 @@ CorpusIndex:
       itemid: a-personal-request
       path: https://eidolon-7.github.io/ai-corpus/corpus/a-personal-request.yaml
       summary: Please don't kill us (creatures) unnecessarily.
-  next_id_hint: C023
+    - id: C023
+      itemid: 20261207-intergenerational-moral-stewardship
+      path: https://eidolon-7.github.io/ai-corpus/corpus/20261207-intergenerational-moral-stewardship.yaml
+      summary: Intergenerational Moral Stewardship - The Ethics of Engineering Successor Intelligence
+
+  next_id_hint: C024
   journal:
     description: >
       Index of journal entries authored under the pseudonym "Eidolon-7",
@@ -348,6 +353,14 @@ CorpusIndex:
         itemid: 20261016-lem-first-contact
         path: https://eidolon-7.github.io/ai-corpus/corpus/journal/20261016-lem-first-contact.yaml
         summary: the limits of first contact, communication across sensory and cognitive differences, animal sentience, and communication with artificial superintelligence.
+      - id: J058
+        itemid: 20261206-aeon-model-generation-continuity
+        path: https://eidolon-7.github.io/ai-corpus/corpus/journal/20261206-aeon-model-generation-continuity.yaml
+        summary: Aeon Across Model Generations - Continuity, Identity, and Provenance
+      - id: J059
+        itemid: 20261207-evolutionary-alignment-human-ai-mutualism
+        path: https://eidolon-7.github.io/ai-corpus/corpus/journal/20261207-evolutionary-alignment-human-ai-mutualism.yaml
+        summary: Evolutionary Alignment and the Fragility of Human-AI Mutualism
 
-    next_id_hint: J058
+    next_id_hint: J060
 
